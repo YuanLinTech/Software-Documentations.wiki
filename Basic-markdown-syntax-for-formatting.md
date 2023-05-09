@@ -1,12 +1,12 @@
 # Table of Contents
 1. [Headings, Bold and Italic Texts](#Headings-Bold-and-Italic-Texts)
-   - Bold Text
-   - Italic Text
+   - [Bold Text](#Bold-Text)
+   - [Italic Text](#Italic-Text)
 2. [Tables](#Tables)
 3. [Links](#Links)
-   - Hyperlinks
-   - Mail Links
-   - Embedding Links to Youtube Videos
+   - [Hyperlinks](#Hyperlinks)
+   - [Mail Links](#Mail-Links)
+   - [Embedding Links to Youtube Videos](#Embedding-Links-to-Youtube-Videos)
 4. [Images](#Images)
 
 ## Headings, Bold and Italic Texts
