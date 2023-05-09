@@ -9,4 +9,5 @@ Here is **my** text.
 
 ### Heading 3
 [Jordan Stanchev Instructor's Example](https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/wiki/Jordan-Stanchev---Instructor's-Example)
+
 [Instructor template markdown](https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/blob/master/topic_templates_syntax_markdown.txt)
