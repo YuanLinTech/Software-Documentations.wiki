@@ -14,4 +14,4 @@ Here is **my** text.
 [Instructor template markdown](https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/blob/master/topic_templates_syntax_markdown.txt)
 
 ### Third-level Heading 2
-[Email me](mailto:yu.an.lintech@gmail.com)
+You can email me at: [yu.an.lintech@gmail.com](mailto:yu.an.lintech@gmail.com)
