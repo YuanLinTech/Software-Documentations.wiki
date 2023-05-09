@@ -8,4 +8,5 @@ Here is **my** text.
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
 ### Heading 3
+[Jordan Stanchev Instructor's Example](https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/wiki/Jordan-Stanchev---Instructor's-Example)
 [Instructor template markdown](https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/blob/master/topic_templates_syntax_markdown.txt)
