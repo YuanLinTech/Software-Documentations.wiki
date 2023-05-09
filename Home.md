@@ -14,7 +14,7 @@
 | Task | Use it to provide instructional information, answering the question "How to do this?", such as "How to Set Up Your Mic and Speakers". |
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
-## Linka
+## Links
 [Jordan Stanchev Instructor's Example](https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/wiki/Jordan-Stanchev---Instructor's-Example)
 
 [Instructor template markdown](https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/blob/master/topic_templates_syntax_markdown.txt)
